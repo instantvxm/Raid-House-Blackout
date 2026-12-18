@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
   <title id="title">RAID HOUSE v203 BLACKOUT 8v8 patched build</title>
-  <desc id="desc">Dark tactical banner with the RAID HOUSE title, BLACKOUT 8v8 subtitle and patch feature tags.</desc>
+  <desc id="desc">Dark banner with the RAID HOUSE title, BLACKOUT 8v8 subtitle and build details.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#05080b"/>
@@ -50,25 +50,25 @@
   </g>
 
   <g font-family="Arial, Helvetica, sans-serif">
-    <text x="84" y="70" fill="#c6f04a" font-size="19" font-weight="700" letter-spacing="7">RAID HOUSE STUDIOS / PATCHED BUILD</text>
+    <text x="84" y="70" fill="#c6f04a" font-size="19" font-weight="700" letter-spacing="7">PATCHED BUILD / RAID HOUSE v203</text>
     <text x="78" y="214" fill="#f3f7ef" font-size="122" font-weight="900" letter-spacing="1">RAID HOUSE</text>
     <text x="84" y="282" fill="#c6f04a" font-size="52" font-weight="900" letter-spacing="11">BLACKOUT 8V8</text>
     <path d="M84 314 H1030" stroke="url(#rule)" stroke-width="3"/>
-    <text x="86" y="353" fill="#aebbad" font-size="22" letter-spacing="3">v203 REBIRTH 25  /  REALISTIC KIT  /  IMAGE VAULT  /  REAPER FX</text>
+    <text x="86" y="353" fill="#aebbad" font-size="22" letter-spacing="3">v203 REBIRTH 25  /  BLACKOUT 8V8  /  BROWSER BUILD</text>
 
     <g font-size="16" font-weight="700" letter-spacing="2">
       <rect x="84" y="380" width="162" height="38" rx="6" fill="#0c1710" stroke="#55772e"/>
       <text x="165" y="405" fill="#d9e8d1" text-anchor="middle">v203 PATCHED</text>
       <rect x="258" y="380" width="168" height="38" rx="6" fill="#0c1710" stroke="#55772e"/>
-      <text x="342" y="405" fill="#d9e8d1" text-anchor="middle">8V8 REALISM</text>
+      <text x="342" y="405" fill="#d9e8d1" text-anchor="middle">8V8 MODE</text>
       <rect x="438" y="380" width="184" height="38" rx="6" fill="#161008" stroke="#85502b"/>
-      <text x="530" y="405" fill="#ffd0ad" text-anchor="middle">21 IMAGE ITEMS</text>
+      <text x="530" y="405" fill="#ffd0ad" text-anchor="middle">CANVAS BUILD</text>
       <rect x="634" y="380" width="144" height="38" rx="6" fill="#161008" stroke="#85502b"/>
-      <text x="706" y="405" fill="#ffd0ad" text-anchor="middle">REAPER FX</text>
+      <text x="706" y="405" fill="#ffd0ad" text-anchor="middle">LOCAL SAVE</text>
     </g>
 
-    <text x="84" y="476" fill="#758276" font-size="15" letter-spacing="3">SINGLE-FILE CANVAS BUILD  /  NO BUILD STEP  /  LOCAL SAVE DATA</text>
-    <text x="1265" y="228" fill="#dcebd7" font-size="92" font-weight="900" text-anchor="middle">08</text>
-    <text x="1265" y="270" fill="#c6f04a" font-size="15" font-weight="700" letter-spacing="5" text-anchor="middle">PLAYER FORMAT</text>
+    <text x="84" y="476" fill="#758276" font-size="15" letter-spacing="3">HTML + JAVASCRIPT  /  NO BUILD STEP  /  LOCAL SAVE DATA</text>
+    <text x="1265" y="228" fill="#dcebd7" font-size="92" font-weight="900" text-anchor="middle">8V8</text>
+    <text x="1265" y="270" fill="#c6f04a" font-size="15" font-weight="700" letter-spacing="5" text-anchor="middle">TEAM MODE</text>
   </g>
 </svg>

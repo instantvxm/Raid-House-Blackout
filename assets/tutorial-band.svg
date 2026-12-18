@@ -26,11 +26,11 @@
   <path d="M0 214 L1600 158 L1600 250 L0 250 Z" fill="#040706" opacity=".65"/>
   <path d="M0 24 L1600 0" stroke="#c6f04a" stroke-width="1" opacity=".2"/>
   <g font-family="Arial, Helvetica, sans-serif">
-    <text x="76" y="62" fill="#c6f04a" font-size="16" font-weight="700" letter-spacing="6">START HERE / TUTORIALS</text>
-    <text x="74" y="140" fill="#f0f5ed" font-size="49" font-weight="900" letter-spacing="1">RUN IT. READ THE KIT. DEPLOY.</text>
-    <text x="77" y="184" fill="#9ead9f" font-size="19" letter-spacing="2">FIVE SHORT WALKTHROUGHS FROM FIRST BOOT TO ROUND FIVE</text>
+    <text x="76" y="62" fill="#c6f04a" font-size="16" font-weight="700" letter-spacing="6">SETUP / TUTORIALS</text>
+    <text x="74" y="140" fill="#f0f5ed" font-size="49" font-weight="900" letter-spacing="1">Setup and mode notes</text>
+    <text x="77" y="184" fill="#9ead9f" font-size="19" letter-spacing="2">FOUR WALKTHROUGHS FOR THIS BUILD</text>
     <path d="M76 207 H1070" stroke="url(#line)" stroke-width="2"/>
-    <text x="1470" y="120" fill="#c6f04a" font-size="74" font-weight="900" text-anchor="end" opacity=".92">01-05</text>
-    <text x="1470" y="164" fill="#8d9c90" font-size="16" font-weight="700" letter-spacing="4" text-anchor="end">TUTORIAL PATH</text>
+    <text x="1470" y="120" fill="#c6f04a" font-size="74" font-weight="900" text-anchor="end" opacity=".92">01-04</text>
+    <text x="1470" y="164" fill="#8d9c90" font-size="16" font-weight="700" letter-spacing="4" text-anchor="end">WALKTHROUGHS</text>
   </g>
 </svg>

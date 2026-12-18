@@ -26,9 +26,9 @@
   <path d="M0 214 L1600 158 L1600 250 L0 250 Z" fill="#040706" opacity=".65"/>
   <path d="M0 24 L1600 0" stroke="#d7ef5a" stroke-width="1" opacity=".2"/>
   <g font-family="Arial, Helvetica, sans-serif">
-    <text x="76" y="62" fill="#d7ef5a" font-size="16" font-weight="700" letter-spacing="6">MODE GUIDE / BLACKOUT 8V8</text>
-    <text x="74" y="140" fill="#f0f5ed" font-size="47" font-weight="900" letter-spacing="1">REALISM LOCKED. NO SHORTCUTS.</text>
-    <text x="77" y="184" fill="#9ead9f" font-size="19" letter-spacing="2">MILITARY OPERATORS / REALISTIC KIT / ROUND LOADOUTS</text>
+    <text x="76" y="62" fill="#d7ef5a" font-size="16" font-weight="700" letter-spacing="6">MODE NOTES / BLACKOUT 8V8</text>
+    <text x="74" y="140" fill="#f0f5ed" font-size="47" font-weight="900" letter-spacing="1">How the mode works</text>
+    <text x="77" y="184" fill="#9ead9f" font-size="19" letter-spacing="2">MILITARY OPERATORS / ATTACHMENTS / ROUND LOADOUTS</text>
     <path d="M76 207 H1070" stroke="url(#line)" stroke-width="2"/>
     <text x="1470" y="120" fill="#d7ef5a" font-size="74" font-weight="900" text-anchor="end" opacity=".92">8V8</text>
     <text x="1470" y="164" fill="#8d9c90" font-size="16" font-weight="700" letter-spacing="4" text-anchor="end">BLACKWOOD + FLOOD</text>
